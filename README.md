@@ -1,0 +1,1 @@
+# https-github.com-krp226-sidpalas-devops-directive-terraform-course
